@@ -1,0 +1,13 @@
+{
+    "Target": {
+        "EntitySet": "SalesOrderHeaders",
+        "Service": "/SAPMDKStyling/Services/com_sap_edm_sampleservice_v4.service",
+        "ReadLink": "{@odata.readLink}"
+    },
+    "OnSuccess": "/SAPMDKStyling/Actions/DeleteEntitySuccessMessage.action",
+    "OnFailure": "/SAPMDKStyling/Actions/DeleteEntityFailureMessage.action",
+    "ActionResult": {
+        "_Name": "delete"
+    },
+    "_Type": "Action.Type.ODataService.DeleteEntity"
+}
